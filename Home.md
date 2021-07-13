@@ -6,3 +6,22 @@ Need to install the packages nuget:
 </ul>
  
 In the web.config configuration file, enter the name of the local sql server data source
+
+<h2>Usage</h2>
+
+post query the exchangeratesapi api and record the transaction
+
+` post  /Transactions/create `
+
+
+
+get the list of all transactions
+
+` get   /Transactions/Index `
+
+
+
+ 
+get the details da transactions
+
+` get   /Transactions/Details/? `
